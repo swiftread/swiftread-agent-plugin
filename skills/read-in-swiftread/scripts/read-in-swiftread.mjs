@@ -29,7 +29,7 @@ import { realpathSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-export const VERSION = '1.0.0'
+export const VERSION = '1.0.1'
 
 // Production API origin. SWIFTREAD_API_ORIGIN overrides it for tests.
 export const DEFAULT_API_ORIGIN = 'https://mcp.swiftread.com'

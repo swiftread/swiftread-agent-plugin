@@ -1,6 +1,6 @@
 {
   "name": "swiftread",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open an answer or a text file you choose in SwiftRead, and read it your way in your browser.",
   "mcpServers": {
     "swiftread": {

@@ -56,6 +56,9 @@ before you use it.
 **Any other MCP client:** connect SwiftRead's MCP server by its URL, as
 [docs/remote-mcp-server.md](docs/remote-mcp-server.md) explains.
 
+The [claude-plugin](claude-plugin) folder holds the version for Claude's plugin
+directory. It uses only the MCP server and contains no script.
+
 ## Requirements
 
 The script needs Node.js 18 or later and network access to SwiftRead. It opens

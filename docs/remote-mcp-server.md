@@ -119,21 +119,24 @@ ever differ.
     {
       "name": "open_in_swiftread",
       "title": "Open in SwiftRead",
-      "description": "Open the complete text the person chose in SwiftRead. Pass the complete chosen text without summarizing or rewriting it. Show the returned link to the person. Never claim access to the whole conversation. The link expires after 30 minutes and can be opened 5 times.",
+      "description": "Opens text the person chose in SwiftRead's reader, for when they ask to read an answer, passage or document in SwiftRead. Takes the complete text as plain text or Markdown and returns a private link that shows it to the person. Receives only the text passed in, not the rest of the conversation. The link expires after 30 minutes and can be opened up to 5 times.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "text": {
             "type": "string",
+            "description": "The complete text the person chose, word for word. SwiftRead keeps it exactly as sent.",
             "minLength": 1,
             "maxLength": 100000
           },
           "title": {
             "type": "string",
+            "description": "A one-line title shown above the text in SwiftRead.",
             "maxLength": 200
           },
           "format": {
             "type": "string",
+            "description": "How the text is written. Markdown is the default.",
             "enum": [
               "text",
               "markdown"
@@ -146,6 +149,7 @@ ever differ.
         "additionalProperties": false
       },
       "annotations": {
+        "title": "Open in SwiftRead",
         "readOnlyHint": false,
         "destructiveHint": false,
         "openWorldHint": false,
