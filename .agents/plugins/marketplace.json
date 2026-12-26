@@ -1,0 +1,20 @@
+{
+  "name": "swiftread",
+  "interface": {
+    "displayName": "SwiftRead"
+  },
+  "plugins": [
+    {
+      "name": "swiftread",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/swiftread/swiftread-agent-plugin.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "swiftread",
+  "version": "1.0.0",
+  "description": "Open an answer or a text file you choose in SwiftRead, and read it your way in your browser. Plain text and Markdown up to 100,000 characters.",
+  "icon": "./assets/icon.png",
+  "author": {
+    "name": "SwiftRead",
+    "url": "https://swiftread.com"
+  },
+  "homepage": "https://swiftread.com",
+  "repository": "https://github.com/swiftread/swiftread-agent-plugin",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/swiftread/swiftread-agent-plugin#readme",
+  "privacyPolicyUrl": "https://swiftread.com/privacy-policy",
+  "supportUrl": "https://swiftread.com/help",
+  "termsOfServiceUrl": "https://swiftread.com/terms",
+  "mcpServers": {
+    "swiftread": {
+      "type": "http",
+      "url": "https://mcp.swiftread.com/ai/mcp/claude"
+    }
+  },
+  "keywords": [
+    "reading",
+    "markdown",
+    "text",
+    "focus",
+    "swiftread"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "swiftread",
+  "version": "1.0.0",
+  "description": "Open an answer or a text file you choose in SwiftRead, and read it your way in your browser.",
+  "mcpServers": {
+    "swiftread": {
+      "type": "http",
+      "url": "https://mcp.swiftread.com/ai/mcp/gemini"
+    }
+  }
+}

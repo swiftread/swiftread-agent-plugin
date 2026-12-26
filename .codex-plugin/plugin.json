@@ -1,0 +1,40 @@
+{
+  "name": "swiftread",
+  "version": "1.0.0",
+  "description": "Open an answer or a text file you choose in SwiftRead, and read it your way in your browser.",
+  "author": {
+    "name": "SwiftRead",
+    "url": "https://swiftread.com"
+  },
+  "homepage": "https://swiftread.com",
+  "license": "MIT",
+  "keywords": [
+    "reading",
+    "markdown",
+    "text",
+    "focus",
+    "swiftread"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "SwiftRead",
+    "shortDescription": "Read the text you choose",
+    "longDescription": "Ask Codex to open an answer or a UTF-8 .md or .txt file in SwiftRead. SwiftRead receives the exact text and gives you a private link that opens it in SwiftRead's reader in your browser. The link works for 30 minutes and opens at most 5 times. Reading works without a SwiftRead account.\n\nThe text is stored encrypted, and only the link can open it. It is deleted within 5 minutes after the link expires. A record without your text (time, rough size, which app sent it) is kept to prevent abuse. When an app creates a SwiftRead reading link for you, we use a keyed, one-way hash of the sending IP address to limit how many links it can create. We delete that record during the first scheduled cleanup after 24 hours. If you save the reading to your SwiftRead library, it is kept like any other saved reading.\n\nThis version supports plain text and Markdown up to 100,000 characters and files up to 1 MiB. It does not open web pages, PDFs or EPUBs, and it only sends the text you ask it to send.",
+    "developerName": "SwiftRead",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://swiftread.com",
+    "supportURL": "https://swiftread.com/help",
+    "privacyPolicyURL": "https://swiftread.com/privacy-policy",
+    "termsOfServiceURL": "https://swiftread.com/terms",
+    "defaultPrompt": [
+      "Open your last answer in SwiftRead so I can read it.",
+      "Open notes.md in SwiftRead."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

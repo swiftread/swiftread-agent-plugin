@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "swiftread",
+  "description": "SwiftRead for coding agents: open the text you choose in SwiftRead.",
+  "owner": {
+    "name": "SwiftRead"
+  },
+  "plugins": [
+    {
+      "name": "swiftread",
+      "description": "Open an answer or a text file you choose in SwiftRead, and read it your way in your browser.",
+      "version": "1.0.0",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://swiftread.com"
+    }
+  ]
+}

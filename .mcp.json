@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "swiftread": {
+      "type": "http",
+      "url": "https://mcp.swiftread.com/ai/mcp/agent_skill"
+    }
+  }
+}
