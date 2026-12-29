@@ -9,7 +9,7 @@
     {
       "name": "swiftread",
       "description": "Open an answer or a text file you choose in SwiftRead, and read it your way in your browser.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "./",
       "category": "productivity",
       "homepage": "https://swiftread.com"

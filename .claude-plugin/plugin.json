@@ -1,6 +1,7 @@
 {
   "name": "swiftread",
-  "version": "1.0.1",
+  "displayName": "SwiftRead",
+  "version": "1.0.2",
   "description": "Open an answer or a text file you choose in SwiftRead, and read it your way in your browser. Plain text and Markdown up to 100,000 characters.",
   "icon": "./assets/icon.png",
   "author": {
